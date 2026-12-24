@@ -112,14 +112,14 @@ label{display:block;margin-top:14px}input[type=range]{width:100%;max-width:380px
 <p class="role">Founder of AIVI Solutions. AI and full-stack developer.</p></div></div>
 <p class="lead">I build AI agents, document assistants and the complete web products around them, from the database to the finished screens.</p>
 <div class="btns"><a class="btn" href="#contact">Start a project</a><a class="btn alt" href="#products">See the products</a><a class="btn alt" href="Ajay-Nagarajan-A-N-CV.pdf" target="_blank" rel="noopener">CV as PDF</a></div></div>
-<a class="herop" href="#crimson"><img src="crimson.jpg" alt="Crimson Campus demo video" style="aspect-ratio:16/9;object-fit:cover"></a>
+<figure><video id="v" controls preload="metadata" playsinline poster="intro.jpg" src="intro.mp4"></video><figcaption>Meet Ajay and AIVI Solutions, in about 3 minutes.</figcaption></figure>
 </div></header>
 <div class="view"><p class="era"><b>Ancient Egypt</b><span>about 2500 BC</span>Stone is cut, dragged and lifted by hand.</p></div>
 <section class="band soft" id="cv"><div>
 <h2>Curriculum vitae</h2>
 <p class="lead" style="margin-bottom:32px">I am a developer from Chennai, India, and the founder of AIVI Solutions. I work across AI models, backends and interfaces, so one person can take your product from idea to working software. I studied computer science and AI in India, with a dual degree at INTI International University in Malaysia, and my team was a joint national winner of Smart India Hackathon 2025.</p>
 <div class="row"><h3>Experience</h3><ul>
-<li><b>Founder, AIVI Solutions</b><br><span>AI products, consulting and education.</span></li>
+<li><b>Founder, AIVI Solutions</b><br><span>AI products, consulting and education. Designed and built Benchline, a bench management system with eight AI agents.</span></li>
 <li><b>AI Developer intern, Rudhra Info Solutions</b>, Mar to Apr 2026<br><span>Document question-answering (RAG) systems and automation. Recognised as Top Performer.</span></li>
 <li><b>AI and Web Developer intern, Hyosene Battery Pvt. Ltd.</b><br><span>Battery monitoring dashboards and health prediction models.</span></li></ul></div>
 </div></section>
@@ -168,7 +168,7 @@ label{display:block;margin-top:14px}input[type=range]{width:100%;max-width:380px
 <div class="view"><p class="era"><b>The modern city</b><span>about 1930 to today</span>Steel frames, lifts and glass turn streets into skylines.</p></div>
 <section class="band blue" id="contact"><div>
 <h2>Tell me what you need built</h2>
-<p class="lead">Two or three lines are enough. I will reply with a scope, price and timeline.</p>
+<p class="lead">Two or three lines are enough. I will reply with a scope, price and timeline, and I can show you Benchline live on a call.</p>
 <div class="contact">
 <p><b>Email</b><a href="mailto:ajaynagarajan2005@gmail.com">ajaynagarajan2005@gmail.com</a></p>
 <p><b>Phone and WhatsApp</b><a href="tel:+919344079360">+91 93440 79360</a></p>
@@ -185,6 +185,10 @@ label{display:block;margin-top:14px}input[type=range]{width:100%;max-width:380px
 // Products add product:true, video, poster, about:[heading, text, text] and parts:[heading, [[name, text]]].
 // Optional: video (file name), img (files in shots/), l (links), note.
 const P=[
+{id:"benchline",product:true,poster:"poster.jpg",parts:["Eight agents at work",[["Talent scout","Scores applicants on skills and experience"],["Workforce planner","Forecasts the people needed over six months"],["Project allocator","Matches the bench to open project seats"],["Task dispatcher","Gives tasks to people with the skill and the hours"],["Delivery monitor","Finds work behind plan, with likely causes"],["Bench coach","Suggests small projects and learning plans"],["Client finder","Looks for companies that need the free skills"],["Growth strategist","Measures output and suggests goals"]]],about:["Benchline puts waiting talent back to work","In large companies, skilled people wait for their next project while other teams are short of the same skills. Benchline shows who is free, who fits an open seat, and which work is falling behind.","Its eight AI agents suggest, and people decide. Hiring, staffing, team changes and client messages wait for a person's approval, with the reason and the numbers shown. Only everyday task assignment runs by itself, and it can be switched off."],t:"Benchline",g:"Demo video · Full stack",d:"A bench management system for large companies. Eight AI agents help HR and managers hire, staff projects, follow delivery and develop the people who are between projects.",k:"FastAPI · SQLAlchemy · PostgreSQL or SQLite · React · TypeScript · Docker · optional Claude API",video:"demo.mp4",img:["bm-overview.jpg","bm-bench.jpg","bm-approvals.jpg"],
+note:"Benchline is a working name. The video and screens show a fictional company with sample data. The agents run on built-in rules, and connecting the Claude API is optional.",
+n:[["React app","Screens for admin, HR, manager, employee"],["FastAPI","Checks the role on every call"],["Eight agents","Find what needs a decision"],["Approvals queue","A person says yes or no"],["Services","Scoring, allocation, forecast, delivery"],["Database","PostgreSQL or SQLite"],["Document assistants","Three, answering with sources"]],
+s:[[0,"An admin presses Run all agents"],[1,"The role is checked and the run starts"],[2,"The project allocator compares everyone on the bench with the open seats"],[4,"A tester with matching backend skills scores 100% for an open seat"],[3,"A manager reads the reason and approves"],[5,"The assignment and its history are saved"],[6,"An employee asks about annual leave and gets the answer with its source"]]},
 {id:"crimson",product:true,video:"crimson.mp4",poster:"crimson.jpg",t:"Crimson Campus",g:"Demo video · Web and Android app",d:"One app for the whole student day. Students see their classes, attendance, results, fees and library books, and reach every campus service from their phone.",k:"Flutter · Firebase or FastAPI · web and Android",img:["cr-home.jpg","cr-services.jpg","cr-support.jpg"],
 about:["Crimson Campus puts the student day in one place","Classes on one site, fees on another and bus times on a notice board turn small questions into emails and queues. Crimson Campus brings them into one app, so students find the answer themselves.","It runs in a web browser and as an Android app, on phones, tablets and computers, in a light or dark theme. The logo, colours and campus map can be made to match your university."],
 parts:["What students can do",[["Virtual student ID","Carry a scannable card with name, number and programme"],["Timetable","See each day's classes, rooms and lecturers"],["Attendance and results","Spot a course below the minimum in time"],["Fees and library","Check due dates and renew books"],["Campus map","Find a building and the walking route"],["Shuttle","See each line and the next departure"],["Facility booking","Reserve a room or the sports hall"],["Helpdesk and campus life","Raise tickets, join clubs, register for events"]]],
@@ -201,6 +205,10 @@ s:[[0,"A call goes unanswered"],[1,"The caller gets a text within seconds"],[4,"
 l:[["Open live site","https://ajaynagarajan2005.github.io/mt-alchemy/"],["Virtual tour","https://ajaynagarajan2005.github.io/mt-alchemy/tour"]],img:["mt1.jpg","mt2.jpg","mt3.jpg"],
 n:[["Visitor","Five roles from guest to super admin"],["Flutter app","Website, courses and store"],["Firebase Auth","Email and password sign-in"],["Firestore rules","Limit access by role"],["Cloud Firestore","Courses, orders, enquiries"],["PayPal sandbox","Test payments only"]],
 s:[[0,"A learner opens a course"],[2,"The learner signs in"],[1,"The course page and price are shown"],[5,"A test payment is made"],[3,"The write is checked against the learner's role"],[4,"The enrolment is stored and lessons unlock"]]},
+{id:"chargewise",t:"ChargeWise AI",g:"Simulated data",d:"A dashboard for managing EV charging demand in Bengaluru, running on synthetic station data.",k:"React · FastAPI · WebSocket · K-Means",
+l:[["Code on GitHub","https://github.com/ajaynagarajan2005/chargewise-ai"]],
+n:[["Station data","Synthetic dataset"],["Forecaster","Exponential smoothing with seasonal patterns"],["Optimiser","Valley-first scheduling"],["Allocator","Scores distance, availability, queue"],["React dashboard","Maps, charts, alerts"]],
+s:[[0,"Sample station readings arrive"],[1,"Demand for the next 24 hours is forecast"],[2,"Charging is moved to quieter hours"],[3,"A driver is matched to a suitable station"],[4,"The dashboard shows the result"]]},
 {id:"exoplanet",t:"Exoplanet Detector",g:"Research build",d:"Analyses telescope light curves for signs of planets and explains its result.",k:"Python · FastAPI · Streamlit · CNN-LSTM · XGBoost · SHAP",
 l:[["Code on GitHub","https://github.com/ajaynagarajan2005/exoplanet-detector-"]],
 n:[["Light curve","TESS or Kepler"],["Clean and detrend","Removes noise"],["Transit search","Box Least Squares"],["Models","CNN-LSTM and XGBoost"],["Report","SHAP explanation and PDF"]],
@@ -209,12 +217,18 @@ s:[[0,"A star ID is entered"],[1,"The signal is cleaned"],[2,"A repeating dip is
 l:[["Code on GitHub","https://github.com/ajaynagarajan2005/ai-voice-detection-api"]],
 n:[["Audio sample","Sent as Base64"],["FastAPI","Checks key, format and size"],["Features","Extracted with librosa"],["Scoring","Rule-based classifier"],["Response","Result as JSON"]],
 s:[[0,"A sample is submitted"],[1,"The request is validated"],[2,"Audio features are measured"],[3,"Rules score the features"],[4,"The result is returned"]]},
+{id:"batterymind",t:"BatteryMind",g:"Award-winning project",d:"Predicts battery charge and health, with a chat assistant for diagnostics.",k:"React · FastAPI · MongoDB · FAISS · scikit-learn",live:"soh",
+n:[["Battery data","Voltage, current, temperature, cycles"],["FastAPI","Receives and cleans readings"],["Models","Random Forest and LSTM"],["MongoDB","Stores readings and results"],["RAG assistant","FAISS search over diagnostics"],["React dashboard","Charts and chat"]],
+s:[[0,"Sample reading arrives: 3.71 V, 1.8 A, 34 °C, cycle 412"],[1,"The reading is checked and cleaned"],[2,"The models estimate charge and health"],[3,"The result is saved"],[4,"User asks: why is pack 2 running warm? The assistant searches the diagnostic notes"],[5,"The dashboard shows the estimate and the answer"]]},
 {id:"ecosight",t:"ECO-SIGHT",g:"Prototype",d:"Detects waste types from a camera feed and answers questions about the results.",k:"YOLOv8n · FastAPI · React · WebSocket · MongoDB",live:"det",
 n:[["Camera","Live video frames"],["WebSocket","Streams frames to the server"],["YOLOv8n","Bin, glass, metal, plastic, other"],["MongoDB","Logs detections"],["Retrieval assistant","Answers questions"],["React view","Boxes and counts"]],
 s:[[0,"A frame is captured"],[1,"The frame is sent to the server"],[2,"The model finds a plastic bottle and a metal can"],[3,"Both detections are logged"],[5,"Boxes and counts appear on screen"],[4,"User asks how to dispose of the can, and the assistant replies"]]},
 {id:"call",t:"AI Call Assistant",g:"In development",d:"A phone agent that answers calls when you are unavailable.",k:"Twilio · Flask · WebSocket · Whisper · OpenAI",
 n:[["Caller","Dials your number"],["Twilio","Streams call audio both ways"],["Flask server","Manages the conversation"],["Whisper","Speech to text"],["LLM","Decides the reply"],["Text to speech","Speaks it back"]],
 s:[[0,"Caller: Hi, is Ajay free?"],[1,"Twilio streams the audio to the server"],[3,"Transcript: Hi, is Ajay free?"],[4,"Reply: He is unavailable right now. May I take a message?"],[5,"The reply is turned into speech"],[1,"The caller hears it on the same call"]]},
+{id:"twinforge",t:"TWINFORGE",g:"Full stack · Research build",d:"An atomic-scale battery digital twin: pick a cathode and an anode and watch five agents run live, each reporting a confidence score.",k:"FastAPI · Server-Sent Events · HTML/JS · MACE-MP-0 · pymatgen · Materials Project",
+n:[["Control room UI","Choose electrodes"],["FastAPI","Streams progress live"],["Retrieval","Materials Project structures"],["Energetics","Voltage with MACE-MP-0"],["Structure","Molecular dynamics"],["Optimisation","Bayesian search of the lattice"],["Characterisation","Simulated XRD"]],
+s:[[0,"An LFP cathode and graphite anode are chosen"],[1,"The run starts and events stream to the screen"],[2,"Crystal structures are fetched"],[3,"Electrode voltages are estimated"],[4,"A short atomic motion simulation runs"],[5,"The lowest energy lattice is searched"],[6,"A diffraction pattern and confidence score are shown"]]},
 {id:"dctracker",t:"DC Tracker",g:"Operations tool",d:"A web dashboard on top of a Telegram-to-Sheets delivery logging system.",k:"Telegram · Google Sheets · Fastify · React",
 n:[["Field staff","Send updates in chat"],["Telegram","Receives the message"],["Google Sheets","One row per delivery"],["Fastify API","Reads and filters"],["React dashboard","Shows the day's status"]],
 s:[[0,"Sample message: DC 104 delivered, 12 boxes"],[1,"The bot receives it"],[2,"A new row is added"],[3,"The API reads the latest rows"],[4,"The dashboard marks DC 104 as delivered"]]},
@@ -242,6 +256,7 @@ const shots=p=>p.img.map((f,i)=>`<img src="shots/${f}" loading="lazy" alt="${p.t
 // Entries with product:true go under Products, the rest under Projects.
 P.filter(p=>p.product).forEach(p=>{$("#prods").insertAdjacentHTML("beforeend",`<a class="prod" href="#${p.id}"><span class="pic"><img src="${p.poster}" alt="${p.t} demo video"><i></i></span><span><span class="tag">${p.g}</span><h3>${p.t}</h3><p class="mut">${p.d}</p><span class="btn">Read more and watch the demo</span></span></a>`)});
 P.filter(p=>!p.product).forEach(p=>{$(p.img?"#feat":"#list").insertAdjacentHTML("beforeend",`<a href="#${p.id}">${p.img?`<img src="shots/${p.img[0]}" loading="lazy" alt="">`:""}<span class="tag">${p.g}</span><h3>${p.t}</h3><p>${p.d}</p></a>`)});
+$("#list").insertAdjacentHTML("beforeend",`<a href="https://cirra-solutions-website.vercel.app/" target="_blank" rel="noopener"><span class="tag">Live website</span><h3>Cirra Solutions Global</h3><p>Corporate site for a cloud ERP consultancy, with service pages, booking and an enquiry form.</p></a>`);
 $("#count").textContent=P.length;
 // Real client reviews only: {q:"their words",by:"Name, role, company"}. The heading appears once there is one.
 const REVIEWS=[];
